@@ -78,7 +78,9 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 # SECOND IMAGE (ORIGINAL)
 
 <img width="668" height="315" alt="Screenshot 2026-12-05 135628" src="https://github.com/user-attachments/assets/ecf75e91-645a-453a-9537-e7f0716bdf69" />
+
 # SECOND IMAGE (REGENERATED USING DALL-E)
+
 <H4>BASIC PROMPT</H4>
 <P>"A realistic, natural photograph of a lived-in modern bedroom. In the center is a queen-sized bed with slightly crumpled oatmeal and forest-green linen bedding and pillows against a wood headboard. Next to it, a dark wood nightstand with a glowing lamp, a book, and a mug. The room features oak wood floors, a textured woven rug, a large window with sheer white curtains, a potted plant, and a corner armchair with a thrown blanket. Captured from a natural, slightly handheld angle in soft daytime window light."</P>
 <H4>OUTPUT</H4>

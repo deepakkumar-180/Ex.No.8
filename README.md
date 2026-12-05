@@ -1,7 +1,8 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
 # Date :
-# Reg. No. 
+# Reg. No.212225230042
+# NAME : DEEPAKKUMAR S
 
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
@@ -53,3 +54,26 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 
 
 ## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+
+# FIRST IMAGE (ORIGINAL)
+
+<img width="780" height="381" alt="Screenshot 2026-12-05 135251" src="https://github.com/user-attachments/assets/16dd4677-f952-4182-8d83-7bdf9ebfa9ea" />
+
+# FIRST IMAGE (GENERATED USING DELL-E)
+
+<H4>BASIC PROMPT</H4>
+<P>"A close-up food photograph of traditional Indian Kaju Katli arranged neatly on a speckled ceramic plate. The sweets are cut into thin, uniform diamond shapes with a smooth, matte pale-ivory cashew fudge texture, topped with delicate, slightly crinkled sheets of edible silver leaf (chandi varak). Shot from a 45-degree angle in soft, natural morning window light with gentle shadows on a warm wooden table. Realistic colors, sharp focus, shallow depth of field."</P>
+<H4>OUTPUT</H4>
+
+<img width="452" height="442" alt="Screenshot 2026-12-05 135230" src="https://github.com/user-attachments/assets/1fa0a9b8-a127-4604-a85f-8e7f1f264d1b" />
+
+<H4>WELL DETAILED PROMPT</H4>
+<P>""Editorial food photograph of traditional Indian Kaju Katli (cashew barfi) stacked and fanned out on a shallow, textured off-white ceramic plate. Each piece is cut into precise, thin diamond shapes with clean, slightly crumbly edges, revealing a dense, smooth, matte pale-beige cashew paste interior. The top surface of each diamond is covered with thin, translucent, slightly wrinkled edible silver foil (varak) that catches soft specular highlights. Set on a dark rustic stone countertop with a few whole raw cashews, a small brass bowl, and a folded patterned Indian textile out of focus in the background. Captured from a 45-degree overhead angle using an 85mm lens, f/2.8 aperture, with warm directional afternoon window light from the left creating soft shadows and natural surface texture. Natural color grading, crisp focus on the center stack, no text or watermarks.""</P>
+<H4>OUTPUT</H4>
+
+<img width="455" height="447" alt="Screenshot 2026-12-05 135345" src="https://github.com/user-attachments/assets/b3fd1932-505c-4261-b4d9-db2e652eb276" />
+
+# SECOND IMAGE 
+
+<img width="668" height="315" alt="Screenshot 2026-12-05 135628" src="https://github.com/user-attachments/assets/ecf75e91-645a-453a-9537-e7f0716bdf69" />
+

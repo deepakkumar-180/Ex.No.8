@@ -72,6 +72,8 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 <H4>OUTPUT</H4>
 
 <img width="455" height="447" alt="Screenshot 2026-12-05 135345" src="https://github.com/user-attachments/assets/b3fd1932-505c-4261-b4d9-db2e652eb276" />
+<H4>WHAT DIFFERENCE :</H4>
+<img width="993" height="577" alt="Screenshot 2026-12-05 140523" src="https://github.com/user-attachments/assets/89456b26-64ad-47d0-a123-fa536459231f" />
 
 # SECOND IMAGE 
 
